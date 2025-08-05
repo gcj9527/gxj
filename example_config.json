@@ -1,0 +1,26 @@
+{
+  "network_adapters": {
+    "tcp_config": {
+      "server_address": "127.0.0.1:8080",
+      "connect_timeout": 10000,
+      "keep_alive": true
+    },
+    "mqtt_config": {
+      "server_address": "broker.hivemq.com:1883",
+      "client_id": "QtNetworkAdapter_001",
+      "username": "",
+      "password": "",
+      "keep_alive": 60,
+      "clean_session": true,
+      "default_topics": [
+        "sensor/temperature",
+        "sensor/humidity",
+        "device/status"
+      ]
+    }
+  },
+  "default_adapter": "TCP",
+  "auto_reconnect": true,
+  "reconnect_interval": 5000,
+  "max_reconnect_attempts": 3
+}
